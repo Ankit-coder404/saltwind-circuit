@@ -27,7 +27,9 @@ You both need the same version of the game.
 | R | Reset the car |
 | M | Music on or off |
 
-You can change the keys in Settings.
+You can change the keys in Settings. Keep Steering help on for easy control: the car follows the road, slows for sharp bends and stays off the walls.
+
+![Crash, drift and brake effects](pictures/effects.jpg)
 
 ## Tracks
 
