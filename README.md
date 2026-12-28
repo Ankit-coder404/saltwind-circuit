@@ -31,6 +31,10 @@ You can change the keys in Settings. Keep Steering help on for easy control: the
 
 ![Crash, drift and brake effects](pictures/effects.jpg)
 
+Water, mud, sand, snow, hay bales and crates on the road slow you down but never knock you out.
+
+![Crashes, water, hay and snow](pictures/obstacles.jpg)
+
 ## Tracks
 
 Saltwind Coast, Neon Harbour, Singapore Bay, Rajputana Streets, Fuji Touge, Alpine Pass, Desert Mirage, Red Rock Canyon and Palm Cove. They have bridges, rivers, tunnels, ramps, swinging barrels, rolling boulders and things to smash.
