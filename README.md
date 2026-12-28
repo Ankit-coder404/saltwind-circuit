@@ -37,6 +37,8 @@ Pick a map, then a car, then race. To play together, one of you creates a room a
 
 Water, mud, sand, snow, hay bales and crates on the road slow you down but never knock you out.
 
+Cars crash only at high speed: a hard hit on the side boundary wrecks your car, and a hard hit between two cars wrecks both.
+
 ![Crashes, water, hay and snow](pictures/obstacles.jpg)
 
 ## Tracks
