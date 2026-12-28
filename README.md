@@ -1,0 +1,50 @@
+# Saltwind Circuit
+
+A 3D car racing game that runs in the browser. Race a friend on another network, or play alone against computer rivals.
+
+**Play it: https://ankit-coder404.github.io/saltwind-circuit/**
+
+![The tracks](pictures/tracks.jpg)
+
+## Play with a friend
+
+1. Both of you open the link above.
+2. Pick a map, choose "Play with a friend" and create a room.
+3. Send your friend the 5-letter room code. Their game switches to your map when they join.
+
+You both need the same version of the game.
+
+## Controls
+
+| Key | Action |
+|---|---|
+| W A S D or arrows | Drive |
+| Space while steering | Drift, then let go for a boost |
+| F | Nitro |
+| Q | Spin |
+| C | Change camera |
+| B | Look back |
+| R | Reset the car |
+| M | Music on or off |
+
+You can change the keys in Settings.
+
+## Tracks
+
+Saltwind Coast, Neon Harbour, Singapore Bay, Rajputana Streets, Fuji Touge, Alpine Pass, Desert Mirage, Red Rock Canyon and Palm Cove. They have bridges, rivers, tunnels, ramps, swinging barrels, rolling boulders and things to smash.
+
+## Change the game
+
+Edit `source/game.html`, then run:
+
+```
+python source/build.py
+```
+
+This puts the code, cars and models together into `index.html`. You need Python 3 and nothing else. The game loads three.js and PeerJS from the internet, so you need a connection to play.
+
+## Credits
+
+- Strale V12 is based on [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept) by Khronos Group and Unity Fan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed for this game.
+- Obstacles, the shipwreck and the ground photos are from [Poly Haven](https://polyhaven.com) (CC0).
+- 3D graphics use [three.js](https://threejs.org). Online play uses [PeerJS](https://peerjs.com).
