@@ -29,6 +29,10 @@ You both need the same version of the game.
 
 You can change the keys in Settings. Keep Steering help on for easy control: the car follows the road, slows for sharp bends and stays off the walls.
 
+Pick a map, then a car, then race. To play together, one of you creates a room and the other presses Join a friend and types the code.
+
+![The menu: map, car and race](pictures/menu.jpg)
+
 ![Crash, drift and brake effects](pictures/effects.jpg)
 
 Water, mud, sand, snow, hay bales and crates on the road slow you down but never knock you out.
