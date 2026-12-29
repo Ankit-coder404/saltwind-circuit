@@ -2,7 +2,7 @@
 
 A 3D car racing game that runs in the browser. Race a friend on another network, or play alone against computer rivals.
 
-**Play it: https://ankit-coder404.github.io/saltwind-circuit/**
+**Play it: https://coffee-n-commits.github.io/saltwind-circuit/**
 
 ![The tracks](pictures/tracks.jpg)
 
